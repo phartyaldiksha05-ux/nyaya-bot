@@ -1,0 +1,114 @@
+{
+  "act": "Bharatiya Nagarik Suraksha Sanhita, 2023",
+  "description": "Replaces CrPC - Covers FIR, Arrest, Trial and Criminal Procedures",
+  "chapters": [
+    {
+      "chapter_number": 1,
+      "chapter_title": "FIR - First Information Report",
+      "sections": [
+        {
+          "section_number": "173",
+          "title": "Information in cognizable cases (FIR)",
+          "description": "Every information relating to the commission of a cognizable offence shall be reduced to writing by the officer in charge of a police station and shall be read over to the informant.",
+          "procedure": [
+            "Step 1: Visit nearest police station",
+            "Step 2: Meet the Station House Officer (SHO)",
+            "Step 3: Give information about the offence verbally or in writing",
+            "Step 4: Police must register FIR for cognizable offences",
+            "Step 5: Get a free copy of FIR — it is your right!",
+            "Step 6: FIR copy must be given immediately"
+          ],
+          "important_rights": [
+            "You have the RIGHT to get a free copy of FIR",
+            "Police CANNOT refuse to register FIR for cognizable offences",
+            "You can complain to Superintendent of Police if FIR is refused",
+            "You can also file FIR online in many states"
+          ],
+          "keywords": ["FIR", "first information report", "police", "cognizable", "complaint"]
+        },
+        {
+          "section_number": "175",
+          "title": "Police officer's power to investigate",
+          "description": "Any officer in charge of a police station may investigate any cognizable case without the order of a Magistrate.",
+          "keywords": ["investigation", "police", "magistrate", "cognizable"]
+        }
+      ]
+    },
+    {
+      "chapter_number": 2,
+      "chapter_title": "Arrest Procedures",
+      "sections": [
+        {
+          "section_number": "35",
+          "title": "Arrest — when police may arrest without warrant",
+          "description": "A police officer may arrest a person without a warrant in cognizable offence cases.",
+          "your_rights_during_arrest": [
+            "Right to know the reason for arrest",
+            "Right to inform a family member or friend",
+            "Right to consult a lawyer",
+            "Right to be produced before magistrate within 24 hours",
+            "Right against self-incrimination",
+            "Right to medical examination"
+          ],
+          "keywords": ["arrest", "warrant", "rights", "police", "custody"]
+        },
+        {
+          "section_number": "36",
+          "title": "Arrest of women",
+          "description": "No woman shall be arrested after sunset and before sunrise except in exceptional circumstances with prior permission of Judicial Magistrate.",
+          "keywords": ["arrest", "women", "sunset", "rights", "magistrate"]
+        }
+      ]
+    },
+    {
+      "chapter_number": 3,
+      "chapter_title": "Bail Procedures",
+      "sections": [
+        {
+          "section_number": "479",
+          "title": "Bail in bailable offences",
+          "description": "When any person accused of a bailable offence is arrested or detained, they shall be released on bail.",
+          "procedure": [
+            "Step 1: Apply for bail at the police station",
+            "Step 2: If denied, apply before Magistrate",
+            "Step 3: Submit bail bond with surety",
+            "Step 4: Court will set bail amount",
+            "Step 5: Pay bail amount and get released"
+          ],
+          "keywords": ["bail", "bailable", "arrest", "release", "surety"]
+        },
+        {
+          "section_number": "480",
+          "title": "Bail in non-bailable offences",
+          "description": "When any person accused of a non-bailable offence is arrested, bail may be granted by the court at its discretion.",
+          "keywords": ["bail", "non-bailable", "court", "discretion"]
+        }
+      ]
+    },
+    {
+      "chapter_number": 4,
+      "chapter_title": "Zero FIR",
+      "sections": [
+        {
+          "section_number": "173A",
+          "title": "Zero FIR",
+          "description": "A Zero FIR can be filed at ANY police station regardless of jurisdiction. The police station receiving it must transfer it to the correct jurisdiction.",
+          "procedure": [
+            "Step 1: Go to ANY nearest police station",
+            "Step 2: File complaint — they MUST register it as Zero FIR",
+            "Step 3: Zero FIR will be transferred to correct police station",
+            "Step 4: You will get a copy of Zero FIR",
+            "Step 5: Follow up with the correct police station"
+          ],
+          "important_notes": [
+            "Zero FIR can be filed anywhere in India",
+            "Very useful in emergencies like rape, kidnapping",
+            "Police CANNOT refuse Zero FIR",
+            "No jurisdiction barrier for Zero FIR"
+          ],
+          "keywords": ["zero FIR", "jurisdiction", "emergency", "any police station"]
+        }
+      ]
+    }
+  ]
+}

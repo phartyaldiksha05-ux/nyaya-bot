@@ -1,0 +1,124 @@
+{
+  "act": "Bharatiya Sakshya Adhiniyam, 2023",
+  "description": "Replaces Indian Evidence Act 1872 - Covers rules of evidence in Indian courts",
+  "chapters": [
+    {
+      "chapter_number": 1,
+      "chapter_title": "Relevancy of Facts",
+      "sections": [
+        {
+          "section_number": "2",
+          "title": "Interpretation clause",
+          "description": "In this Adhiniyam, the following words and expressions are used in the following senses: Court includes all Judges and Magistrates.",
+          "keywords": ["interpretation", "court", "judge", "magistrate", "definitions"]
+        },
+        {
+          "section_number": "3",
+          "title": "Evidence may be given of facts in issue",
+          "description": "Evidence may be given in any suit or proceeding of the existence or non-existence of every fact in issue and of such other facts declared to be relevant.",
+          "keywords": ["evidence", "facts", "issue", "proceedings"]
+        }
+      ]
+    },
+    {
+      "chapter_number": 2,
+      "chapter_title": "Admissions and Confessions",
+      "sections": [
+        {
+          "section_number": "15",
+          "title": "Admission defined",
+          "description": "An admission is a statement oral or documentary or contained in electronic form which suggests any inference as to any fact in issue or relevant fact.",
+          "keywords": ["admission", "statement", "oral", "documentary", "electronic"]
+        },
+        {
+          "section_number": "22",
+          "title": "Confession caused by inducement, threat or promise",
+          "description": "A confession made by an accused person is irrelevant in a criminal proceeding if the making of the confession appears to have been caused by any inducement, threat or promise.",
+          "important_rights": [
+            "Confession under threat is NOT valid in court",
+            "Confession must be voluntary to be admissible",
+            "Police cannot force confession"
+          ],
+          "keywords": ["confession", "threat", "inducement", "forced", "rights"]
+        },
+        {
+          "section_number": "23",
+          "title": "Confession to police officer",
+          "description": "No confession made to a police officer shall be proved as against a person accused of any offence.",
+          "important_rights": [
+            "Confession made to police is NOT admissible as evidence",
+            "Only confession before Magistrate is valid",
+            "You do NOT have to confess to police"
+          ],
+          "keywords": ["confession", "police", "inadmissible", "magistrate", "rights"]
+        }
+      ]
+    },
+    {
+      "chapter_number": 3,
+      "chapter_title": "Digital and Electronic Evidence",
+      "sections": [
+        {
+          "section_number": "57",
+          "title": "Admissibility of electronic records",
+          "description": "Any information contained in an electronic record which is printed on paper, stored, recorded or copied in optical or magnetic media produced by a computer shall be deemed to be a document.",
+          "examples": [
+            "WhatsApp messages can be used as evidence",
+            "Emails are valid evidence",
+            "CCTV footage is valid evidence",
+            "Digital photographs are valid evidence",
+            "Call recordings can be evidence"
+          ],
+          "keywords": ["electronic", "digital", "evidence", "whatsapp", "email", "CCTV"]
+        },
+        {
+          "section_number": "58",
+          "title": "Conditions for admissibility of electronic evidence",
+          "description": "Electronic evidence must meet certain conditions to be admissible in court including proper certificate of authenticity.",
+          "keywords": ["electronic evidence", "admissibility", "certificate", "authenticity"]
+        }
+      ]
+    },
+    {
+      "chapter_number": 4,
+      "chapter_title": "Witnesses",
+      "sections": [
+        {
+          "section_number": "107",
+          "title": "Who may testify",
+          "description": "All persons shall be competent to testify unless the Court considers that they are prevented from understanding the questions put to them.",
+          "keywords": ["witness", "testify", "competent", "court"]
+        },
+        {
+          "section_number": "111",
+          "title": "Evidence of hostile witness",
+          "description": "When a witness is called by one party and gives evidence unfavorable to that party, the court may permit that party to cross examine their own witness.",
+          "keywords": ["hostile witness", "cross examine", "evidence", "court"]
+        }
+      ]
+    },
+    {
+      "chapter_number": 5,
+      "chapter_title": "Burden of Proof",
+      "sections": [
+        {
+          "section_number": "93",
+          "title": "Burden of proof",
+          "description": "Whoever desires any Court to give judgment as to any legal right or liability dependent on the existence of facts which he asserts must prove those facts exist.",
+          "keywords": ["burden of proof", "facts", "judgment", "legal right"]
+        },
+        {
+          "section_number": "96",
+          "title": "Presumption of innocence",
+          "description": "The burden of proving that an accused person is guilty lies on the prosecution. An accused person is presumed innocent until proven guilty.",
+          "important_rights": [
+            "You are INNOCENT until proven guilty",
+            "Prosecution must PROVE guilt beyond reasonable doubt",
+            "Accused does NOT have to prove innocence"
+          ],
+          "keywords": ["innocent", "guilty", "presumption", "prosecution", "burden"]
+        }
+      ]
+    }
+  ]
+}
