@@ -1,0 +1,18 @@
+# Backend
+fastapi
+uvicorn
+pydantic
+python-multipart
+
+# Embeddings & Vector DB
+sentence-transformers
+faiss-cpu
+numpy
+
+# LLM — Groq (free cloud API, no local install needed)
+groq
+
+# Utilities
+python-dotenv
+httpx
+pandas
