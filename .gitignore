@@ -1,5 +1,10 @@
-venv/
 __pycache__/
 *.pyc
 .env
-*.txt~
+*.egg-info/
+faiss_index/*.index
+faiss_index/*.pkl
+venv/
+.venv/
+node_modules/
+*.log
