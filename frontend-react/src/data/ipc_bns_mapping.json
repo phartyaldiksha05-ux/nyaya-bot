@@ -1,0 +1,126 @@
+{
+  "title": "IPC to BNS Section Mapping",
+  "description": "Maps old Indian Penal Code (IPC) sections to new Bharatiya Nyaya Sanhita (BNS) 2023 sections",
+  "mappings": [
+    {
+      "ipc_section": "302",
+      "ipc_title": "Punishment for Murder",
+      "bns_section": "103",
+      "bns_title": "Punishment for Murder",
+      "changes": "Section number changed, punishment remains same",
+      "keywords": ["murder", "death", "homicide"]
+    },
+    {
+      "ipc_section": "304",
+      "ipc_title": "Punishment for Culpable Homicide",
+      "bns_section": "105",
+      "bns_title": "Punishment for Culpable Homicide",
+      "changes": "Section number changed, definition slightly refined",
+      "keywords": ["culpable homicide", "death", "punishment"]
+    },
+    {
+      "ipc_section": "307",
+      "ipc_title": "Attempt to Murder",
+      "bns_section": "109",
+      "bns_title": "Attempt to Murder",
+      "changes": "Section number changed, same punishment",
+      "keywords": ["attempt", "murder", "assault"]
+    },
+    {
+      "ipc_section": "376",
+      "ipc_title": "Punishment for Rape",
+      "bns_section": "63",
+      "bns_title": "Punishment for Rape",
+      "changes": "Section number changed, definition expanded",
+      "keywords": ["rape", "sexual assault", "women"]
+    },
+    {
+      "ipc_section": "354",
+      "ipc_title": "Assault on woman with intent to outrage modesty",
+      "bns_section": "74",
+      "bns_title": "Assault on woman with intent to outrage modesty",
+      "changes": "Section number changed, punishment increased",
+      "keywords": ["assault", "modesty", "women", "harassment"]
+    },
+    {
+      "ipc_section": "379",
+      "ipc_title": "Punishment for Theft",
+      "bns_section": "303",
+      "bns_title": "Punishment for Theft",
+      "changes": "Section number changed, same definition",
+      "keywords": ["theft", "stealing", "property"]
+    },
+    {
+      "ipc_section": "392",
+      "ipc_title": "Punishment for Robbery",
+      "bns_section": "309",
+      "bns_title": "Punishment for Robbery",
+      "changes": "Section number changed, same punishment",
+      "keywords": ["robbery", "theft", "force"]
+    },
+    {
+      "ipc_section": "406",
+      "ipc_title": "Punishment for Criminal Breach of Trust",
+      "bns_section": "316",
+      "bns_title": "Punishment for Criminal Breach of Trust",
+      "changes": "Section number changed, same definition",
+      "keywords": ["breach of trust", "misappropriation"]
+    },
+    {
+      "ipc_section": "420",
+      "ipc_title": "Cheating and dishonestly inducing delivery of property",
+      "bns_section": "318",
+      "bns_title": "Cheating",
+      "changes": "Section number changed, definition broadened to include digital fraud",
+      "keywords": ["cheating", "fraud", "dishonesty", "property"]
+    },
+    {
+      "ipc_section": "498A",
+      "ipc_title": "Husband or relative of husband subjecting woman to cruelty",
+      "bns_section": "85",
+      "bns_title": "Cruelty by husband or his relatives",
+      "changes": "Section number changed, definition of cruelty expanded",
+      "keywords": ["cruelty", "husband", "domestic violence", "women"]
+    },
+    {
+      "ipc_section": "304B",
+      "ipc_title": "Dowry Death",
+      "bns_section": "80",
+      "bns_title": "Dowry Death",
+      "changes": "Section number changed, same punishment",
+      "keywords": ["dowry", "death", "women", "marriage"]
+    },
+    {
+      "ipc_section": "323",
+      "ipc_title": "Punishment for voluntarily causing hurt",
+      "bns_section": "115",
+      "bns_title": "Voluntarily causing hurt",
+      "changes": "Section number changed, fine amount increased",
+      "keywords": ["hurt", "injury", "assault", "voluntarily"]
+    },
+    {
+      "ipc_section": "120B",
+      "ipc_title": "Punishment of criminal conspiracy",
+      "bns_section": "61",
+      "bns_title": "Criminal Conspiracy",
+      "changes": "Section number changed, scope expanded",
+      "keywords": ["conspiracy", "criminal", "planning"]
+    },
+    {
+      "ipc_section": "153A",
+      "ipc_title": "Promoting enmity between groups",
+      "bns_section": "196",
+      "bns_title": "Promoting enmity between groups",
+      "changes": "Section number changed, digital content included",
+      "keywords": ["enmity", "religion", "race", "hate speech"]
+    },
+    {
+      "ipc_section": "509",
+      "ipc_title": "Word, gesture or act intended to insult the modesty of a woman",
+      "bns_section": "79",
+      "bns_title": "Word, gesture or act intended to insult modesty of woman",
+      "changes": "Section number changed, online harassment included",
+      "keywords": ["insult", "modesty", "women", "gesture", "harassment"]
+    }
+  ]
+}

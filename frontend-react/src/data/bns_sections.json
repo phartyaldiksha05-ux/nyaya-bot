@@ -1,0 +1,381 @@
+{
+  "act": "Bharatiya Nyaya Sanhita, 2023",
+  "chapters": [
+    {
+      "chapter_number": 1,
+      "chapter_title": "General Provisions",
+      "sections": [
+        {
+          "section_number": "1",
+          "title": "Short title, commencement and application",
+          "description": "This Act may be called the Bharatiya Nyaya Sanhita, 2023. It extends to the whole of India.",
+          "punishment": "N/A",
+          "keywords": ["title", "commencement", "application"]
+        },
+        {
+          "section_number": "2",
+          "title": "Definitions",
+          "description": "In this Act, unless the context otherwise requires, definitions of terms used throughout the Act.",
+          "punishment": "N/A",
+          "keywords": ["definitions", "terms"]
+        }
+      ]
+    },
+    {
+      "chapter_number": 4,
+      "chapter_title": "Of Abetment, Criminal Conspiracy and Attempt",
+      "sections": [
+        {
+          "section_number": "45",
+          "title": "Abetment of a thing",
+          "description": "A person abets the doing of a thing who instigates any person to do that thing.",
+          "punishment": "Depends on the offence abetted",
+          "keywords": ["abetment", "instigation", "conspiracy"]
+        },
+        {
+          "section_number": "61",
+          "title": "Criminal Conspiracy",
+          "description": "When two or more persons agree to do an illegal act or an act which is not illegal by illegal means, such an agreement is called criminal conspiracy.",
+          "punishment": "Imprisonment up to 6 months or fine or both",
+          "keywords": ["conspiracy", "criminal", "planning", "agreement"]
+        }
+      ]
+    },
+    {
+      "chapter_number": 6,
+      "chapter_title": "Offences Against Human Body",
+      "sections": [
+        {
+          "section_number": "100",
+          "title": "Culpable homicide",
+          "description": "Whoever causes death by doing an act with the intention of causing death or bodily injury likely to cause death commits culpable homicide.",
+          "punishment": "Imprisonment for life or up to 10 years + fine",
+          "keywords": ["culpable homicide", "death", "intention", "bodily injury"]
+        },
+        {
+          "section_number": "103",
+          "title": "Punishment for murder",
+          "description": "Whoever commits murder shall be punished with death or imprisonment for life and shall also be liable to fine.",
+          "punishment": "Death or imprisonment for life + fine",
+          "keywords": ["murder", "death", "punishment", "homicide"]
+        },
+        {
+          "section_number": "105",
+          "title": "Culpable homicide not amounting to murder",
+          "description": "Whoever commits culpable homicide not amounting to murder shall be punished.",
+          "punishment": "Imprisonment up to 10 years or life + fine",
+          "keywords": ["culpable homicide", "death", "punishment"]
+        },
+        {
+          "section_number": "109",
+          "title": "Attempt to murder",
+          "description": "Whoever attempts to commit murder and does any act towards the commission of such offence shall be punished.",
+          "punishment": "Imprisonment up to 10 years + fine",
+          "keywords": ["attempt", "murder", "assault"]
+        },
+        {
+          "section_number": "115",
+          "title": "Voluntarily causing hurt",
+          "description": "Whoever voluntarily causes hurt to any person shall be punished.",
+          "punishment": "Imprisonment up to 1 year or fine up to 10,000 or both",
+          "keywords": ["hurt", "injury", "assault", "voluntarily"]
+        },
+        {
+          "section_number": "117",
+          "title": "Voluntarily causing grievous hurt",
+          "description": "Whoever voluntarily causes grievous hurt shall be punished with imprisonment or fine.",
+          "punishment": "Imprisonment up to 7 years + fine",
+          "keywords": ["grievous hurt", "serious injury", "assault"]
+        },
+        {
+          "section_number": "118",
+          "title": "Voluntarily causing hurt by dangerous weapons",
+          "description": "Whoever causes hurt by means of any instrument for shooting, stabbing or cutting shall be punished.",
+          "punishment": "Imprisonment up to 3 years or fine or both",
+          "keywords": ["weapon", "hurt", "knife", "gun", "dangerous"]
+        },
+        {
+          "section_number": "124",
+          "title": "Act endangering life or personal safety of others",
+          "description": "Whoever does any act so rashly or negligently as to endanger human life or personal safety of others shall be punished.",
+          "punishment": "Imprisonment up to 3 months or fine up to 2500 or both",
+          "keywords": ["negligence", "rash", "endanger", "safety"]
+        },
+        {
+          "section_number": "125",
+          "title": "Causing hurt by act endangering life",
+          "description": "Whoever causes hurt to any person by doing any act so rashly or negligently as to endanger human life.",
+          "punishment": "Imprisonment up to 6 months or fine up to 5000 or both",
+          "keywords": ["rash", "negligent", "hurt", "accident"]
+        },
+        {
+          "section_number": "106",
+          "title": "Causing death by negligence",
+          "description": "Whoever causes death of any person by doing any rash or negligent act not amounting to culpable homicide shall be punished.",
+          "punishment": "Imprisonment up to 5 years + fine",
+          "keywords": ["negligence", "death", "accident", "rash driving"]
+        }
+      ]
+    },
+    {
+      "chapter_number": 5,
+      "chapter_title": "Offences Against Women and Children",
+      "sections": [
+        {
+          "section_number": "63",
+          "title": "Rape",
+          "description": "A man is said to commit rape if he has sexual intercourse with a woman without her consent or against her will.",
+          "punishment": "Rigorous imprisonment not less than 10 years, may extend to life + fine",
+          "keywords": ["rape", "sexual assault", "consent", "women"]
+        },
+        {
+          "section_number": "64",
+          "title": "Punishment for rape",
+          "description": "Whoever commits rape shall be punished with rigorous imprisonment for a term which shall not be less than ten years.",
+          "punishment": "Minimum 10 years rigorous imprisonment, may extend to life + fine",
+          "keywords": ["rape", "punishment", "imprisonment", "women"]
+        },
+        {
+          "section_number": "65",
+          "title": "Punishment for rape in certain cases",
+          "description": "Whoever commits rape on a woman under sixteen years of age shall be punished with rigorous imprisonment for life.",
+          "punishment": "Rigorous imprisonment for life + fine",
+          "keywords": ["rape", "minor", "child", "sixteen years"]
+        },
+        {
+          "section_number": "70",
+          "title": "Gang rape",
+          "description": "Where a woman is raped by one or more persons constituting a group or acting in furtherance of common intention.",
+          "punishment": "Rigorous imprisonment for life + fine",
+          "keywords": ["gang rape", "group", "women", "sexual assault"]
+        },
+        {
+          "section_number": "74",
+          "title": "Assault or use of criminal force on woman with intent to outrage her modesty",
+          "description": "Whoever assaults or uses criminal force to any woman, intending to outrage or knowing it likely to outrage her modesty.",
+          "punishment": "Imprisonment up to 2 years or fine or both",
+          "keywords": ["assault", "modesty", "women", "harassment"]
+        },
+        {
+          "section_number": "75",
+          "title": "Sexual harassment",
+          "description": "Any man who commits sexual harassment shall be punished. Sexual harassment includes unwelcome physical contact, demand for sexual favours, showing pornography.",
+          "punishment": "Imprisonment up to 3 years or fine or both",
+          "keywords": ["sexual harassment", "workplace", "women", "unwelcome"]
+        },
+        {
+          "section_number": "76",
+          "title": "Assault or use of criminal force with intent to disrobe",
+          "description": "Whoever assaults or uses criminal force to any woman or abets such act with the intention of disrobing her.",
+          "punishment": "Imprisonment not less than 3 years, up to 7 years + fine",
+          "keywords": ["disrobe", "assault", "women", "criminal force"]
+        },
+        {
+          "section_number": "77",
+          "title": "Voyeurism",
+          "description": "Whoever watches or captures the image of a woman engaging in a private act without her consent commits voyeurism.",
+          "punishment": "First conviction: 1-3 years + fine. Subsequent: 3-7 years + fine",
+          "keywords": ["voyeurism", "privacy", "women", "camera", "image"]
+        },
+        {
+          "section_number": "78",
+          "title": "Stalking",
+          "description": "Any man who follows a woman and contacts or attempts to contact her to foster personal interaction repeatedly despite a clear indication of disinterest commits stalking.",
+          "punishment": "First conviction: up to 3 years + fine. Subsequent: up to 5 years + fine",
+          "keywords": ["stalking", "following", "women", "harassment", "online"]
+        },
+        {
+          "section_number": "79",
+          "title": "Word gesture or act intended to insult modesty of woman",
+          "description": "Whoever intending to insult the modesty of any woman utters any word makes any sound or gesture or exhibits any object online or otherwise.",
+          "punishment": "Imprisonment up to 3 years + fine",
+          "keywords": ["insult", "modesty", "women", "gesture", "online harassment"]
+        },
+        {
+          "section_number": "80",
+          "title": "Dowry death",
+          "description": "Where the death of a woman is caused by burns or bodily injury within seven years of marriage and it is shown that she was subjected to cruelty by husband or his relatives.",
+          "punishment": "Imprisonment not less than 7 years, may extend to life",
+          "keywords": ["dowry", "death", "women", "marriage", "burns"]
+        },
+        {
+          "section_number": "85",
+          "title": "Cruelty by husband or his relatives",
+          "description": "Whoever being the husband or the relative of the husband of a woman subjects such woman to cruelty shall be punished.",
+          "punishment": "Imprisonment up to 3 years + fine",
+          "keywords": ["cruelty", "husband", "domestic violence", "women", "relatives"]
+        },
+        {
+          "section_number": "86",
+          "title": "Cruelty defined",
+          "description": "Cruelty means wilful conduct likely to drive the woman to suicide or cause grave injury or danger to life, or harassment to coerce her to meet unlawful demands.",
+          "punishment": "N/A - Definition section",
+          "keywords": ["cruelty", "definition", "domestic violence", "harassment"]
+        }
+      ]
+    },
+    {
+      "chapter_number": 17,
+      "chapter_title": "Offences Against Property",
+      "sections": [
+        {
+          "section_number": "303",
+          "title": "Theft",
+          "description": "Whoever intending to take dishonestly any moveable property out of the possession of any person without that person's consent.",
+          "punishment": "Imprisonment up to 3 years or fine or both",
+          "keywords": ["theft", "stealing", "property", "moveable"]
+        },
+        {
+          "section_number": "304",
+          "title": "Theft in dwelling house",
+          "description": "Whoever commits theft in any building tent or vessel used as a human dwelling shall be punished.",
+          "punishment": "Imprisonment up to 7 years + fine",
+          "keywords": ["theft", "house", "dwelling", "burglary"]
+        },
+        {
+          "section_number": "305",
+          "title": "Theft by clerk or servant",
+          "description": "Whoever being a clerk or servant commits theft in respect of property in the possession of his master shall be punished.",
+          "punishment": "Imprisonment up to 7 years + fine",
+          "keywords": ["theft", "servant", "clerk", "employee", "master"]
+        },
+        {
+          "section_number": "308",
+          "title": "Robbery",
+          "description": "In all robbery there is either theft or extortion. When theft is robbery and when extortion is robbery.",
+          "punishment": "Rigorous imprisonment up to 10 years + fine",
+          "keywords": ["robbery", "theft", "extortion", "force"]
+        },
+        {
+          "section_number": "309",
+          "title": "Attempt to commit robbery",
+          "description": "Whoever attempts to commit robbery shall be punished.",
+          "punishment": "Rigorous imprisonment up to 7 years + fine",
+          "keywords": ["robbery", "attempt", "theft"]
+        },
+        {
+          "section_number": "310",
+          "title": "Dacoity",
+          "description": "When five or more persons conjointly commit or attempt to commit a robbery it is called dacoity.",
+          "punishment": "Rigorous imprisonment for life or up to 10 years + fine",
+          "keywords": ["dacoity", "robbery", "gang", "five persons"]
+        },
+        {
+          "section_number": "316",
+          "title": "Criminal breach of trust",
+          "description": "Whoever being entrusted with property or dominion over property dishonestly misappropriates it.",
+          "punishment": "Imprisonment up to 7 years + fine",
+          "keywords": ["breach of trust", "misappropriation", "property", "entrusted"]
+        },
+        {
+          "section_number": "318",
+          "title": "Cheating",
+          "description": "Whoever by deceiving any person fraudulently or dishonestly induces the person so deceived to deliver any property commits cheating.",
+          "punishment": "Imprisonment up to 3 years or fine or both",
+          "keywords": ["cheating", "fraud", "dishonesty", "property", "deception"]
+        },
+        {
+          "section_number": "319",
+          "title": "Cheating by personation",
+          "description": "A person is said to cheat by personation if he cheats by pretending to be some other person or by knowingly substituting one person for another.",
+          "punishment": "Imprisonment up to 5 years or fine or both",
+          "keywords": ["cheating", "personation", "identity", "fraud", "impersonation"]
+        },
+        {
+          "section_number": "323",
+          "title": "Dishonest misappropriation of property",
+          "description": "Whoever dishonestly misappropriates or converts to his own use any moveable property shall be punished.",
+          "punishment": "Imprisonment up to 2 years or fine or both",
+          "keywords": ["misappropriation", "property", "dishonest", "convert"]
+        }
+      ]
+    },
+    {
+      "chapter_number": 11,
+      "chapter_title": "Offences Against Public Tranquility",
+      "sections": [
+        {
+          "section_number": "189",
+          "title": "Unlawful assembly",
+          "description": "An assembly of five or more persons is called unlawful assembly if the common object is to commit any offence or to resist execution of any law.",
+          "punishment": "Imprisonment up to 6 months or fine or both",
+          "keywords": ["unlawful assembly", "riot", "five persons", "public order"]
+        },
+        {
+          "section_number": "191",
+          "title": "Rioting",
+          "description": "Whenever force or violence is used by an unlawful assembly in prosecution of the common object of such assembly every member of such assembly is guilty of the offence of rioting.",
+          "punishment": "Imprisonment up to 2 years or fine or both",
+          "keywords": ["riot", "violence", "unlawful assembly", "public order"]
+        },
+        {
+          "section_number": "196",
+          "title": "Promoting enmity between groups",
+          "description": "Whoever commits any act which is prejudicial to maintenance of harmony between different religious racial language or regional groups and which disturbs public tranquility.",
+          "punishment": "Imprisonment up to 3 years or fine or both",
+          "keywords": ["enmity", "religion", "race", "hate speech", "communal"]
+        }
+      ]
+    },
+    {
+      "chapter_number": 14,
+      "chapter_title": "Offences Relating to Documents",
+      "sections": [
+        {
+          "section_number": "336",
+          "title": "Forgery",
+          "description": "Whoever makes any false document or false electronic record or part of a document with intent to cause damage or injury to the public commits forgery.",
+          "punishment": "Imprisonment up to 2 years or fine or both",
+          "keywords": ["forgery", "false document", "fake", "electronic record"]
+        },
+        {
+          "section_number": "340",
+          "title": "Using as genuine a forged document",
+          "description": "Whoever fraudulently or dishonestly uses as genuine any document which he knows to be a forged document shall be punished.",
+          "punishment": "Imprisonment up to 6 years + fine",
+          "keywords": ["forged document", "fake", "fraudulent", "genuine"]
+        }
+      ]
+    },
+    {
+      "chapter_number": 15,
+      "chapter_title": "Offences Relating to Marriage",
+      "sections": [
+        {
+          "section_number": "82",
+          "title": "Cohabitation caused by man deceitfully inducing belief of lawful marriage",
+          "description": "Every man who by deceit causes any woman who is not lawfully married to him to believe that she is lawfully married to him and to cohabit with him shall be punished.",
+          "punishment": "Imprisonment up to 10 years + fine",
+          "keywords": ["marriage", "deceit", "cohabitation", "false marriage", "women"]
+        },
+        {
+          "section_number": "84",
+          "title": "Bigamy",
+          "description": "Whoever having a husband or wife living marries in any case in which such marriage is void by reason of its taking place during the life of such husband or wife.",
+          "punishment": "Imprisonment up to 7 years + fine",
+          "keywords": ["bigamy", "marriage", "second marriage", "husband", "wife"]
+        }
+      ]
+    },
+    {
+      "chapter_number": 16,
+      "chapter_title": "Defamation and Related Offences",
+      "sections": [
+        {
+          "section_number": "356",
+          "title": "Defamation",
+          "description": "Whoever by words either spoken or intended to be read or by signs or by visible representations makes or publishes any imputation concerning any person intending to harm the reputation of such person commits defamation.",
+          "punishment": "Imprisonment up to 2 years or fine or both",
+          "keywords": ["defamation", "reputation", "slander", "libel", "false statement"]
+        },
+        {
+          "section_number": "351",
+          "title": "Criminal intimidation",
+          "description": "Whoever threatens another with any injury to his person reputation or property with intent to cause alarm to that person commits criminal intimidation.",
+          "punishment": "Imprisonment up to 2 years or fine or both",
+          "keywords": ["intimidation", "threat", "alarm", "injury", "fear"]
+        }
+      ]
+    }
+  ]
+}
